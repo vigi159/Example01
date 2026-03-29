@@ -1,0 +1,31 @@
+<svg width="900" height="700" viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="700" fill="#F8F5EF"/>
+
+  <g transform="translate(450 235)">
+    <path d="M0 20 L-110 -60" stroke="#0F2742" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M0 20 L110 -60" stroke="#0F2742" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M0 20 L0 120" stroke="#0F2742" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M-72 88 L0 170 L72 88" stroke="#D4AF6A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="0" cy="8" r="7" fill="#D4AF6A"/>
+  </g>
+
+  <text x="450" y="500"
+        text-anchor="middle"
+        fill="#0F2742"
+        font-family="Montserrat, Avenir Next, Arial, sans-serif"
+        font-size="54"
+        font-weight="600"
+        letter-spacing="1.5">
+    Yến Việt
+  </text>
+
+  <text x="450" y="540"
+        text-anchor="middle"
+        fill="#D4AF6A"
+        font-family="Montserrat, Avenir Next, Arial, sans-serif"
+        font-size="16"
+        font-weight="500"
+        letter-spacing="4">
+    PREMIUM BIRD'S NEST
+  </text>
+</svg>

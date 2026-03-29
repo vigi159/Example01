@@ -1,0 +1,81 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#F8F5EF"/>
+
+  <!-- Monogram YV - Sharp Professional Style -->
+  <g transform="translate(600,450)">
+    
+    <!-- Left wing - sharp angled -->
+    <path d="M-200 120 L-120 -80 L-60 -20 L-140 120 Z" fill="#0F2742"/>
+    
+    <!-- Right wing - sharp angled -->
+    <path d="M200 120 L120 -80 L60 -20 L140 120 Z" fill="#0F2742"/>
+    
+    <!-- Wing accent lines -->
+    <line x1="-100" y1="-60" x2="-40" y2="-10" stroke="#D4AF6A" stroke-width="4"/>
+    <line x1="100" y1="-60" x2="40" y2="-10" stroke="#D4AF6A" stroke-width="4"/>
+    
+    <!-- Body - sleek V shape -->
+    <path d="M-80 140 L0 280 L80 140 L40 120 L0 200 L-40 120 Z" fill="#0F2742"/>
+    
+    <!-- Inner V highlight -->
+    <path d="M-40 160 L0 240 L40 160" stroke="#D4AF6A" stroke-width="6" fill="none" stroke-linecap="round"/>
+    
+    <!-- Bird head - sharp -->
+    <path d="M0 -120 L30 -180 L-30 -180 Z" fill="#0F2742"/>
+    
+    <!-- Head side accents -->
+    <path d="M-28 -178 L-50 -160 L-20 -155 Z" fill="#D4AF6A"/>
+    <path d="M28 -178 L50 -160 L20 -155 Z" fill="#D4AF6A"/>
+    
+    <!-- Beak - sharp triangle -->
+    <path d="M0 -122 L10 -150 L-10 -150 Z" fill="#B08A4A"/>
+    
+    <!-- Eye left -->
+    <circle cx="-12" cy="-152" r="5" fill="#D4AF6A"/>
+    <!-- Eye right -->
+    <circle cx="12" cy="-152" r="5" fill="#D4AF6A"/>
+    
+    <!-- V letter integration - sharp legs -->
+    <path d="M-200 300 L-80 140" stroke="#0F2742" stroke-width="28" stroke-linecap="round"/>
+    <path d="M200 300 L80 140" stroke="#0F2742" stroke-width="28" stroke-linecap="round"/>
+    <path d="M-180 290 L-70 145" stroke="#D4AF6A" stroke-width="6"/>
+    <path d="M180 290 L70 145" stroke="#D4AF6A" stroke-width="6"/>
+    
+    <!-- Premium accent dots -->
+    <circle cx="-160" cy="80" r="8" fill="#D4AF6A"/>
+    <circle cx="160" cy="80" r="8" fill="#D4AF6A"/>
+    
+    <!-- Bottom accent line -->
+    <line x1="-200" y1="320" x2="200" y2="320" stroke="#D4AF6A" stroke-width="3"/>
+    
+  </g>
+
+  <!-- Wordmark - Sharp Professional Typography -->
+  <text x="600" y="920"
+        text-anchor="middle"
+        fill="#0F2742"
+        font-family="Montserrat, Avenir Next, Arial, sans-serif"
+        font-size="100"
+        font-weight="800"
+        letter-spacing="4">YẾN VIỆT</text>
+
+  <!-- Tagline - Elegant -->
+  <text x="600" y="980"
+        text-anchor="middle"
+        fill="#D4AF6A"
+        font-family="Montserrat, Arial, sans-serif"
+        font-size="26"
+        font-weight="600"
+        letter-spacing="10">YẾN SÀO CAO CẤP</text>
+
+  <!-- Decorative lines -->
+  <line x1="300" y1="1010" x2="520" y2="1010" stroke="#0F2742" stroke-width="2"/>
+  <line x1="680" y1="1010" x2="900" y2="1010" stroke="#0F2742" stroke-width="2"/>
+  <circle cx="600" cy="1010" r="4" fill="#D4AF6A"/>
+
+  <!-- Premium corner accents -->
+  <path d="M40 40 L80 40 L40 80 Z" fill="#D4AF6A"/>
+  <path d="M1160 40 L1120 40 L1160 80 Z" fill="#D4AF6A"/>
+  <path d="M40 1160 L80 1160 L40 1120 Z" fill="#D4AF6A"/>
+  <path d="M1160 1160 L1120 1160 L1160 1120 Z" fill="#D4AF6A"/>
+</svg>

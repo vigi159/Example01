@@ -1,0 +1,41 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" fill="#F8F5EF"/>
+
+  <g transform="translate(0,20)">
+    <!-- Outer wings / premium emblem -->
+    <path d="M470 210C355 280 315 430 356 585C385 695 447 772 520 850C455 815 401 807 348 821C304 700 275 593 281 491C290 350 358 245 470 210Z" fill="#0F2742"/>
+    <path d="M730 210C845 280 885 430 844 585C815 695 753 772 680 850C745 815 799 807 852 821C896 700 925 593 919 491C910 350 842 245 730 210Z" fill="#0F2742"/>
+
+    <!-- Inner bird body -->
+    <path d="M601 342C657 342 706 386 712 456C716 509 696 560 662 612C633 656 619 707 620 770C621 809 629 846 645 880C592 848 560 794 555 730C550 662 571 613 602 565C631 520 645 482 643 445C641 405 625 370 601 342Z" fill="#D4AF6A"/>
+
+    <!-- Bird head / neck -->
+    <path d="M605 332C658 328 705 346 739 381C709 383 685 398 669 423C651 452 649 485 663 520C637 501 620 472 614 434C608 396 605 365 605 332Z" fill="#D4AF6A"/>
+
+    <!-- Beak -->
+    <path d="M726 386C758 384 782 391 800 406C775 412 754 424 736 442C737 419 733 401 726 386Z" fill="#8F6A2F"/>
+
+    <!-- Eye -->
+    <circle cx="696" cy="419" r="10" fill="#0F2742"/>
+
+    <!-- Tail -->
+    <path d="M555 728C516 781 487 836 472 895C456 958 462 1016 486 1070C438 1015 415 958 417 894C419 823 463 761 555 728Z" fill="#D4AF6A"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="600" y="1060"
+        text-anchor="middle"
+        fill="#0F2742"
+        font-family="Avenir Next, Montserrat, Arial, sans-serif"
+        font-size="86"
+        font-weight="700"
+        letter-spacing="1.5">Yến Việt</text>
+
+  <text x="600" y="1110"
+        text-anchor="middle"
+        fill="#B08A4A"
+        font-family="Avenir Next, Montserrat, Arial, sans-serif"
+        font-size="24"
+        font-weight="600"
+        letter-spacing="8">YẾN SÀO CAO CẤP</text>
+</svg>
